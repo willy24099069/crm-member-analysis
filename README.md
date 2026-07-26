@@ -1,4 +1,4 @@
-# 批發商客戶價值分群與差異化行銷策略
+# 批發商客戶價值分群與差異化行銷策略作品集
 
 ---
 
@@ -8,9 +8,9 @@
 
 ---
 
-## 專案背景
+## 資料背景
 
-本專案使用 Kaggle網站 的
+資料集使用 Kaggle網站 的
 [Online Retail II 資料集](https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci/data)，
 涵蓋一家英國電商平台於 2009-12 至 2011-12 間的交易紀錄。
 
