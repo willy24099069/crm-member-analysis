@@ -53,7 +53,7 @@ Power BI Dashboard
 
 | 工具 | 用途 |
 |---|---|
-| Python(Pandas) | 資料清洗、EDA、RFM 計算、K-Means 分群 |
+| Python | 資料清洗、EDA、RFM 計算、K-Means 分群 |
 | BigQuery SQL | SQL 版 RFM 計算、K-Means 模型訓練 |
 | Power BI | 互動式 Dashboard |
 
